@@ -13,13 +13,14 @@
      </repository>
  </repositories>
 ```
-### 
+### 一个父pom项目
+> 用于初级阶段的一些常用jar包
 ```
 <dependencies>
      <dependency>
-         <artifactId>base-utils</artifactId>
-         <groupId>mill.java.base</groupId>
-         <version>1.0-SNAPSHOT</version>
+        <groupId>priv.mill</groupId>
+	<artifactId>parent-base</artifactId>
+	<version>0.0.1-SNAPSHOT</version>
      </dependency>
  </dependencies>
 ```
