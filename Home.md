@@ -24,5 +24,5 @@
 ```
 > 如果你也想要发布maven项目，可以执行如下命令将你的项目打包到本地，然后再上传
 ```
-mvn deploy -DaltDeploymentRepository=hengyunabc-mvn-repo::default::file:/home/hengyunabc/code
+mvn deploy -DaltDeploymentRepository=mill-mvn-repo::default::file:/Users/mill/Documents/gits/maven-deploy/
 ```
