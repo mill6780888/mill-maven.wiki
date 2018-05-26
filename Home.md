@@ -22,6 +22,14 @@
 	<version>0.0.1-SNAPSHOT</version>
  </parent>
 ```
+### web父pom
+```
+  <parent>
+  	<groupId>priv.mill</groupId>
+  	<artifactId>web-parent</artifactId>
+  	<version>0.0.1-SNAPSHOT</version>
+  </parent>
+```
 > 如果你也想要发布maven项目，可以执行如下命令将你的项目打包到本地，然后再上传
 ```
 mvn deploy -DaltDeploymentRepository=mill-mvn-repo::default::file:/Users/mill/Documents/gits/maven-deploy/
